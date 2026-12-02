@@ -1,0 +1,31 @@
+name: LG-Bank
+version: 1.0.0
+main: com.advancedbank.LGBankPlugin
+api-version: '1.21'
+description: Advanced banking system with GUI, cashier NPCs and PlaceholderAPI support.
+author: LG
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+commands:
+  bank:
+    description: Open your bank account.
+    usage: /bank
+    aliases: [lgbank]
+  bankadmin:
+    description: LG-Bank administration.
+    usage: /bankadmin help
+    aliases: [badmin]
+  bankcommand:
+    description: Enable or disable the /bank command and the cashier NPCs.
+    usage: /bankcommand <block|enable|status> <casher|command>
+    aliases: [bankcmd]
+permissions:
+  lgbank.use:
+    description: Use /bank
+    default: true
+  lgbank.cashier:
+    description: Use cashier NPCs
+    default: true
+  lgbank.admin:
+    description: LG-Bank administration
+    default: op
